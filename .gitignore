@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.sql
+*.sql.gz
+*.log
+error_log
+dtuc_vote_log.txt
+.DS_Store
+/wp-content/uploads/
+/restore/
